@@ -1,0 +1,7 @@
+
+> request-logger-backend@1.0.0 start
+> node index.js
+
+Server listening on http://localhost:3000
+[Request] GET /time 200 - 3.161 ms
+[Request] POST /echo 200 - 4.189 ms
